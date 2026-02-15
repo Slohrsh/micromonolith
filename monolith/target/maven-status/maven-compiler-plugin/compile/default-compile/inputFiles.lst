@@ -1,0 +1,10 @@
+/Users/selina/MicroMonolith/monolith/src/main/java/com/example/monolith/inventory/infra/InMemoryInventoryRepository.java
+/Users/selina/MicroMonolith/monolith/src/main/java/com/example/monolith/inventory/infra/RestInventoryResource.java
+/Users/selina/MicroMonolith/monolith/src/main/java/com/example/monolith/inventory/infra/SmallRyeInventoryEventPublisher.java
+/Users/selina/MicroMonolith/monolith/src/main/java/com/example/monolith/inventory/infra/SmallRyeOrderCreatedListener.java
+/Users/selina/MicroMonolith/monolith/src/main/java/com/example/monolith/notification/infra/InMemoryNotificationRepository.java
+/Users/selina/MicroMonolith/monolith/src/main/java/com/example/monolith/notification/infra/RestNotificationResource.java
+/Users/selina/MicroMonolith/monolith/src/main/java/com/example/monolith/notification/infra/SmallRyeInventoryReservedListener.java
+/Users/selina/MicroMonolith/monolith/src/main/java/com/example/monolith/order/infra/InMemoryOrderRepository.java
+/Users/selina/MicroMonolith/monolith/src/main/java/com/example/monolith/order/infra/RestOrderResource.java
+/Users/selina/MicroMonolith/monolith/src/main/java/com/example/monolith/order/infra/SmallRyeOrderEventPublisher.java

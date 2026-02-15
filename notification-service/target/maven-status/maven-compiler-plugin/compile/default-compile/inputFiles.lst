@@ -1,0 +1,7 @@
+/Users/selina/MicroMonolith/notification-service/src/main/java/com/example/notification/api/NotificationApi.java
+/Users/selina/MicroMonolith/notification-service/src/main/java/com/example/notification/model/Notification.java
+/Users/selina/MicroMonolith/notification-service/src/main/java/com/example/notification/service/NotificationServiceImpl.java
+/Users/selina/MicroMonolith/notification-service/src/main/java/com/example/notification/usecase/GetNotificationsUseCase.java
+/Users/selina/MicroMonolith/notification-service/src/main/java/com/example/notification/usecase/InventoryReservedListener.java
+/Users/selina/MicroMonolith/notification-service/src/main/java/com/example/notification/usecase/NotificationRepository.java
+/Users/selina/MicroMonolith/notification-service/src/main/java/com/example/notification/usecase/SendNotificationUseCase.java

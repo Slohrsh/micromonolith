@@ -1,0 +1,10 @@
+com/example/monolith/order/infra/RestOrderResource.class
+com/example/monolith/order/infra/SmallRyeOrderEventPublisher.class
+com/example/monolith/notification/infra/RestNotificationResource.class
+com/example/monolith/notification/infra/InMemoryNotificationRepository.class
+com/example/monolith/notification/infra/SmallRyeInventoryReservedListener.class
+com/example/monolith/inventory/infra/SmallRyeInventoryEventPublisher.class
+com/example/monolith/order/infra/InMemoryOrderRepository.class
+com/example/monolith/inventory/infra/RestInventoryResource.class
+com/example/monolith/inventory/infra/SmallRyeOrderCreatedListener.class
+com/example/monolith/inventory/infra/InMemoryInventoryRepository.class

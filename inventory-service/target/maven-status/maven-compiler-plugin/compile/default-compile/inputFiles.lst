@@ -1,0 +1,8 @@
+/Users/selina/MicroMonolith/inventory-service/src/main/java/com/example/inventory/api/InventoryApi.java
+/Users/selina/MicroMonolith/inventory-service/src/main/java/com/example/inventory/model/InventoryItem.java
+/Users/selina/MicroMonolith/inventory-service/src/main/java/com/example/inventory/service/InventoryServiceImpl.java
+/Users/selina/MicroMonolith/inventory-service/src/main/java/com/example/inventory/usecase/GetStockUseCase.java
+/Users/selina/MicroMonolith/inventory-service/src/main/java/com/example/inventory/usecase/InventoryEventPublisher.java
+/Users/selina/MicroMonolith/inventory-service/src/main/java/com/example/inventory/usecase/InventoryRepository.java
+/Users/selina/MicroMonolith/inventory-service/src/main/java/com/example/inventory/usecase/OrderCreatedListener.java
+/Users/selina/MicroMonolith/inventory-service/src/main/java/com/example/inventory/usecase/ReserveStockUseCase.java

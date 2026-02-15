@@ -1,0 +1,8 @@
+com/example/inventory/usecase/InventoryRepository.class
+com/example/inventory/usecase/ReserveStockUseCase.class
+com/example/inventory/model/InventoryItem.class
+com/example/inventory/service/InventoryServiceImpl.class
+com/example/inventory/api/InventoryApi.class
+com/example/inventory/usecase/InventoryEventPublisher.class
+com/example/inventory/usecase/OrderCreatedListener.class
+com/example/inventory/usecase/GetStockUseCase.class
